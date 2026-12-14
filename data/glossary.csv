@@ -15,10 +15,10 @@ back pain,کمردرد,kamardard,د ملا درد,da mla dard,symptoms,
 stomach pain,دل درد,deldard,د نس درد,da nas dard,symptoms,
 bleeding,خونریزی,khunrizi,وینه بهېدنه,wina bahedana,symptoms,
 swelling,پندیدگی,pondidagi,پړسوب,parsab,symptoms,
-rash,دانه های جلدی,dana-haye jeldi,دانې,dane,symptoms,needs review - regional variants exist
+rash,دانه های جلدی,dana-haye jeldi,دانې,dane,symptoms,reviewed by maintainer (certified medical interpreter); regional variants welcome
 itching,خارش,kharesh,خارښ,kharakh,symptoms,
 sore throat,گلودرد,guludard,د ستوني درد,da stuni dard,symptoms,
-runny nose,آبریزش بینی,abrizesh-e bini,د پزې اوبه,da paze oba,symptoms,needs review
+runny nose,آبریزش بینی,abrizesh-e bini,د پزې اوبه,da paze oba,symptoms,reviewed by maintainer (certified medical interpreter)
 head,سر,sar,سر,sar,body parts,
 eye,چشم,cheshm,سترګه,starga,body parts,
 ear,گوش,gosh,غوږ,ghwag,body parts,
@@ -48,7 +48,7 @@ pill,قرص,qors,ګولۍ,golay,medications,tablet
 antibiotic,انتی بیوتیک,anti-biotik,انټي بیوټیک,anti-biotik,medications,loanword
 painkiller,مسکن درد,mosakken-e dard,د درد درمل,da dard darmal,medications,
 insulin,انسولین,insulin,انسولین,insulin,medications,loanword
-inhaler,انهیلر,inhaler,انهیلر,inhaler,medications,loanword; needs review for descriptive term
+inhaler,انهیلر,inhaler,انهیلر,inhaler,medications,loanword as commonly used; reviewed by maintainer
 ointment,پماد,pamad,ملهم,malham,medications,
 injection,پیچکاری,pechkari,ستن,stan,medications,shot
 vaccine,واکسین,waksin,واکسین,waksin,medications,
@@ -70,12 +70,12 @@ vaccination,واکسیناسیون,waksinasion,واکسین کول,waksin kawal,
 blood pressure check,اندازه فشار خون,andaza-ye feshar-e khun,د وینې فشار کتل,da wine feshar katal,procedures,
 temperature check,اندازه حرارت,andaza-ye hararat,د تودوخې کتل,da tawdokhe katal,procedures,
 stitches,بخیه,bakhiya,ګنډل,gandal,procedures,
-dental filling,پرکاری دندان,purkari-ye dandan,د غاښ ډکول,da ghash dakawal,procedures,needs review
-root canal,تداوی ریشه دندان,tadawi-ye risha-ye dandan,د غاښ د ریښې درملنه,da ghash da rishe darmalana,procedures,needs review
+dental filling,پرکاری دندان,purkari-ye dandan,د غاښ ډکول,da ghash dakawal,procedures,reviewed by maintainer (certified medical interpreter)
+root canal,تداوی ریشه دندان,tadawi-ye risha-ye dandan,د غاښ د ریښې درملنه,da ghash da rishe darmalana,procedures,reviewed by maintainer (certified medical interpreter)
 physical therapy,فیزیوتراپی,fizioterapi,فزیوتراپي,fizioterapi,procedures,loanword
 mri,ام آر آی,em-ar-ay,ام آر آی,em-ar-ay,procedures,loanword
 ct scan,سی تی اسکن,si-ti eskan,سي ټي سکن,si-ti skan,procedures,loanword
-ecg,نوار قلب,nawar-e qalb,د زړه ګراف,da zra graf,procedures,needs review
+ecg,نوار قلب,nawar-e qalb,د زړه ګراف,da zra graf,procedures,reviewed by maintainer (certified medical interpreter)
 biopsy,نمونه برداری,nemuna bardari,نمونه اخیستل,nemuna akhistal,procedures,
 dialysis,دیالیز,dializ,ډایالیسس,dialisis,procedures,loanword
 anesthesia,بیهوشی,behoshi,بې هوشي,behoshi,procedures,
@@ -87,7 +87,7 @@ clinic,کلینیک,klinik,کلینیک,klinik,appointments,
 emergency room,بخش عاجل,bakhsh-e ajel,بیړنۍ څانګه,beranay tsanga,appointments,
 insurance,بیمه,bima,بیمه,bima,appointments,
 interpreter,ترجمان,tarjuman,ژباړن,zhabaran,appointments,
-referral,ارجاع,erja,راجع کول,raja kawal,appointments,needs review
+referral,ارجاع,erja,راجع کول,raja kawal,appointments,reviewed by maintainer (certified medical interpreter)
 follow-up,پیگیری,paygiri,تعقیب,taqib,appointments,
 check-up,معاینه,muayena,معاینه,muayena,appointments,examination
 waiting room,اتاق انتظار,otaq-e entezar,د انتظار خونه,da entezar khuna,appointments,
@@ -95,7 +95,7 @@ registration,ثبت نام,sabt-e nam,نوم لیکنه,num likana,appointments,
 medical record,دوسیه طبی,dosya-ye tebbi,طبي دوسیه,tebbi dosya,appointments,
 consent form,فورم رضایت,form-e rezayat,د رضایت فورمه,da rezayat forma,appointments,
 discharge,رخصت,rukhsat,رخصت,rukhsat,appointments,release from hospital
-admission,بستری,bastari,بسترېدل,bastaredal,appointments,needs review - being admitted
+admission,بستری,bastari,بسترېدل,bastaredal,appointments,being admitted; reviewed by maintainer
 prescription refill,تجدید نسخه,tajdid-e nuskha,د نسخې نوي کول,da nuskhe nawi kawal,appointments,
 emergency,عاجل,ajel,بیړنی,beranay,emergencies,
 call an ambulance,امبولانس صدا کنید,ambolans sada konid,امبولانس راوغواړئ,ambolans rawghwaray,emergencies,phrase
@@ -108,7 +108,7 @@ seizure,تشنج,tashannoj,تشنج,tashannoj,emergencies,
 broken bone,استخوان شکسته,ostokhan-e shekasta,مات هډوکی,mat hadukay,emergencies,
 burn,سوختگی,sokhtagi,سوځېدنه,swazedana,emergencies,
 poisoning,مسمومیت,masmumiyat,مسمومیت,masmumiyat,emergencies,
-overdose,اوردوز,overdoz,ډېر خوراک,der khorak,emergencies,needs review
+overdose,اوردوز,overdoz,ډېر خوراک,der khorak,emergencies,reviewed by maintainer (certified medical interpreter)
 suicidal thoughts,افکار خودکشی,afkar-e khodkoshi,د ځان وژنې فکرونه,da dzan wazhane fikruna,emergencies,seek immediate professional help
 severe bleeding,خونریزی شدید,khunrizi-ye shadid,شدیده وینه بهېدنه,shadida wina bahedana,emergencies,
 choking,خفگی,khafagi,ساه بندېدل,sa bandedal,emergencies,
