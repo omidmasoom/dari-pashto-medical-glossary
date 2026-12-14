@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dari-pashto-medical-glossary"
+version = "0.1.0"
+description = "Open Dari/Pashto medical glossary for interpreters and refugee healthcare"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Omid Masoom" }]
+keywords = ["dari", "pashto", "medical", "interpreter", "glossary", "refugee-health"]
+
+[project.scripts]
+medglossary = "medglossary.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

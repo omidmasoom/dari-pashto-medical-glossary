@@ -1,0 +1,117 @@
+english,dari,dari_translit,pashto,pashto_translit,category,notes
+fever,تب,taba,تبه,taba,symptoms,
+pain,درد,dard,درد,dard,symptoms,
+headache,سردردی,sardardi,د سر درد,da sar dard,symptoms,
+cough,سرفه,sorfa,ټوخی,tokhay,symptoms,
+nausea,دلبدی,delbadi,زړه بدوالی,zra badwalay,symptoms,
+vomiting,استفراغ,estefragh,کانګې,kange,symptoms,
+diarrhea,اسهال,eshal,نس ناستی,nas nasti,symptoms,
+constipation,قبضیت,qabziyat,قبض,qabz,symptoms,
+dizziness,سرگیچی,sargichi,سر ګرځېدل,sar garzedal,symptoms,
+fatigue,خستگی,khastagi,ستړیا,starya,symptoms,
+shortness of breath,تنگی نفس,tangi-ye nafas,ساه لنډي,sa landi,symptoms,
+chest pain,درد سینه,dard-e sina,د سینې درد,da sine dard,symptoms,
+back pain,کمردرد,kamardard,د ملا درد,da mla dard,symptoms,
+stomach pain,دل درد,deldard,د نس درد,da nas dard,symptoms,
+bleeding,خونریزی,khunrizi,وینه بهېدنه,wina bahedana,symptoms,
+swelling,پندیدگی,pondidagi,پړسوب,parsab,symptoms,
+rash,دانه های جلدی,dana-haye jeldi,دانې,dane,symptoms,needs review - regional variants exist
+itching,خارش,kharesh,خارښ,kharakh,symptoms,
+sore throat,گلودرد,guludard,د ستوني درد,da stuni dard,symptoms,
+runny nose,آبریزش بینی,abrizesh-e bini,د پزې اوبه,da paze oba,symptoms,needs review
+head,سر,sar,سر,sar,body parts,
+eye,چشم,cheshm,سترګه,starga,body parts,
+ear,گوش,gosh,غوږ,ghwag,body parts,
+nose,بینی,bini,پزه,paza,body parts,
+mouth,دهن,dahan,خوله,khula,body parts,
+throat,گلو,gulu,ستونی,stunay,body parts,
+neck,گردن,gardan,غاړه,ghara,body parts,
+shoulder,شانه,shana,اوږه,oga,body parts,
+arm,بازو,bazu,مټ,mat,body parts,
+hand,دست,dast,لاس,las,body parts,
+finger,انگشت,angosht,ګوته,guta,body parts,
+chest,سینه,sina,سینه,sina,body parts,
+heart,قلب,qalb,زړه,zra,body parts,
+lung,شش,shosh,سږي,sagi,body parts,plural in Pashto commonly used
+stomach,معده,meda,معده,meda,body parts,abdomen: Dari شکم (shekam); Pashto نس (nas)
+liver,جگر,jegar,ځیګر,zegar,body parts,
+kidney,گرده,gorda,پښتورګی,pashtorgay,body parts,
+leg,پا,pa,پښه,pkha,body parts,
+knee,زانو,zanu,زنګون,zangun,body parts,
+foot,قدم,qadam,پښه,pkha,body parts,
+bone,استخوان,ostokhan,هډوکی,hadukay,body parts,
+blood,خون,khun,وینه,wina,body parts,
+skin,پوست,post,څرمن,tsarman,body parts,
+tooth,دندان,dandan,غاښ,ghash,body parts,
+medicine,دوا,dawa,درمل,darmal,medications,
+pill,قرص,qors,ګولۍ,golay,medications,tablet
+antibiotic,انتی بیوتیک,anti-biotik,انټي بیوټیک,anti-biotik,medications,loanword
+painkiller,مسکن درد,mosakken-e dard,د درد درمل,da dard darmal,medications,
+insulin,انسولین,insulin,انسولین,insulin,medications,loanword
+inhaler,انهیلر,inhaler,انهیلر,inhaler,medications,loanword; needs review for descriptive term
+ointment,پماد,pamad,ملهم,malham,medications,
+injection,پیچکاری,pechkari,ستن,stan,medications,shot
+vaccine,واکسین,waksin,واکسین,waksin,medications,
+vitamin,ویتامین,vitamin,وېټامین,vitamin,medications,loanword
+dose,مقدار,meqdar,مقدار,meqdar,medications,amount per dose
+prescription,نسخه,nuskha,نسخه,nuskha,medications,
+pharmacy,دواخانه,dawakhana,درملتون,darmaltun,medications,
+syrup,شربت,sharbat,شربت,sharbat,medications,
+eye drops,قطره چشم,qatra-ye cheshm,د سترګو څاڅکي,da stargo tsatski,medications,
+blood pressure medicine,دوای فشار خون,dawa-ye feshar-e khun,د وینې فشار درمل,da wine feshar darmal,medications,
+allergy medicine,دوای حساسیت,dawa-ye hassasiyat,د حساسیت درمل,da hassasiyat darmal,medications,
+bandage,بنداژ,bandazh,پټۍ,patay,medications,
+blood test,آزمایش خون,azmayesh-e khun,د وینې معاینه,da wine muayena,procedures,
+urine test,آزمایش ادرار,azmayesh-e edrar,د ادرار معاینه,da edrar muayena,procedures,
+x-ray,اکسری,eksre,اکسري,eksre,procedures,loanword
+ultrasound,سونوگرافی,sonografi,الټراساونډ,ultrasound,procedures,loanword
+surgery,عملیات,amaliyat,عملیات,amaliyat,procedures,also means operation generally
+vaccination,واکسیناسیون,waksinasion,واکسین کول,waksin kawal,procedures,
+blood pressure check,اندازه فشار خون,andaza-ye feshar-e khun,د وینې فشار کتل,da wine feshar katal,procedures,
+temperature check,اندازه حرارت,andaza-ye hararat,د تودوخې کتل,da tawdokhe katal,procedures,
+stitches,بخیه,bakhiya,ګنډل,gandal,procedures,
+dental filling,پرکاری دندان,purkari-ye dandan,د غاښ ډکول,da ghash dakawal,procedures,needs review
+root canal,تداوی ریشه دندان,tadawi-ye risha-ye dandan,د غاښ د ریښې درملنه,da ghash da rishe darmalana,procedures,needs review
+physical therapy,فیزیوتراپی,fizioterapi,فزیوتراپي,fizioterapi,procedures,loanword
+mri,ام آر آی,em-ar-ay,ام آر آی,em-ar-ay,procedures,loanword
+ct scan,سی تی اسکن,si-ti eskan,سي ټي سکن,si-ti skan,procedures,loanword
+ecg,نوار قلب,nawar-e qalb,د زړه ګراف,da zra graf,procedures,needs review
+biopsy,نمونه برداری,nemuna bardari,نمونه اخیستل,nemuna akhistal,procedures,
+dialysis,دیالیز,dializ,ډایالیسس,dialisis,procedures,loanword
+anesthesia,بیهوشی,behoshi,بې هوشي,behoshi,procedures,
+appointment,قرار ملاقات,qarar-e molaqat,وخت,waqt,appointments,Pashto also اپاینټمنټ (loanword)
+doctor,داکتر,daktar,ډاکټر,daktar,appointments,
+nurse,نرس,nars,نرس,nars,appointments,
+hospital,شفاخانه,shafakhana,روغتون,roghtun,appointments,
+clinic,کلینیک,klinik,کلینیک,klinik,appointments,
+emergency room,بخش عاجل,bakhsh-e ajel,بیړنۍ څانګه,beranay tsanga,appointments,
+insurance,بیمه,bima,بیمه,bima,appointments,
+interpreter,ترجمان,tarjuman,ژباړن,zhabaran,appointments,
+referral,ارجاع,erja,راجع کول,raja kawal,appointments,needs review
+follow-up,پیگیری,paygiri,تعقیب,taqib,appointments,
+check-up,معاینه,muayena,معاینه,muayena,appointments,examination
+waiting room,اتاق انتظار,otaq-e entezar,د انتظار خونه,da entezar khuna,appointments,
+registration,ثبت نام,sabt-e nam,نوم لیکنه,num likana,appointments,
+medical record,دوسیه طبی,dosya-ye tebbi,طبي دوسیه,tebbi dosya,appointments,
+consent form,فورم رضایت,form-e rezayat,د رضایت فورمه,da rezayat forma,appointments,
+discharge,رخصت,rukhsat,رخصت,rukhsat,appointments,release from hospital
+admission,بستری,bastari,بسترېدل,bastaredal,appointments,needs review - being admitted
+prescription refill,تجدید نسخه,tajdid-e nuskha,د نسخې نوي کول,da nuskhe nawi kawal,appointments,
+emergency,عاجل,ajel,بیړنی,beranay,emergencies,
+call an ambulance,امبولانس صدا کنید,ambolans sada konid,امبولانس راوغواړئ,ambolans rawghwaray,emergencies,phrase
+heart attack,حمله قلبی,hamla-ye qalbi,د زړه حمله,da zra hamla,emergencies,
+stroke,سکته مغزی,sakta-ye maghzi,مغزي سکته,maghzi sakta,emergencies,
+allergic reaction,عکس العمل حساسیتی,aksolamal-e hassasiyati,حساسيتي عکس العمل,hassasiyati aksolamal,emergencies,
+difficulty breathing,مشکل تنفس,mushkel-e tanaffos,د ساه اخیستلو ستونزه,da sa akhistalo stunza,emergencies,
+unconscious,بیهوش,behosh,بې هوښه,behosha,emergencies,
+seizure,تشنج,tashannoj,تشنج,tashannoj,emergencies,
+broken bone,استخوان شکسته,ostokhan-e shekasta,مات هډوکی,mat hadukay,emergencies,
+burn,سوختگی,sokhtagi,سوځېدنه,swazedana,emergencies,
+poisoning,مسمومیت,masmumiyat,مسمومیت,masmumiyat,emergencies,
+overdose,اوردوز,overdoz,ډېر خوراک,der khorak,emergencies,needs review
+suicidal thoughts,افکار خودکشی,afkar-e khodkoshi,د ځان وژنې فکرونه,da dzan wazhane fikruna,emergencies,seek immediate professional help
+severe bleeding,خونریزی شدید,khunrizi-ye shadid,شدیده وینه بهېدنه,shadida wina bahedana,emergencies,
+choking,خفگی,khafagi,ساه بندېدل,sa bandedal,emergencies,
+fall,افتادن,oftadan,لوېدل,lwedal,emergencies,
+wound,زخم,zakhm,ټپ,tap,emergencies,
+baby fever,تب نوزاد,tab-e nawzad,د ماشوم تبه,da mashum taba,emergencies,
